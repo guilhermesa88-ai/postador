@@ -1,379 +1,391 @@
 {
   "fonte": "FipeZap — Índice de Venda Residencial",
-  "fonte_url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-202610-residencial-venda.pdf",
+  "fonte_url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-202611-residencial-venda.pdf",
   "descricao": "Variação percentual do preço de venda de imóveis residenciais nas 22 capitais monitoradas, em três horizontes",
-  "periodo": "2026-10",
-  "extraido_em": "2026-12-01T02:55:13.553342+00:00",
-  "hash_pdf": "bbd580d65d49ae87",
+  "periodo": "2026-11",
+  "extraido_em": "2026-12-02T03:20:01.021078+00:00",
+  "hash_pdf": "ab2b74529b341b4e",
   "horizontes": {
     "mensal": {
-      "indice_geral_pct": 0.48,
+      "indice_geral_pct": 0.32,
       "capitais": [
         {
           "cidade": "Aracaju",
-          "variacao_pct": 1.99
-        },
-        {
-          "cidade": "Brasília",
-          "variacao_pct": 1.85
+          "variacao_pct": 1.65
         },
         {
           "cidade": "Recife",
-          "variacao_pct": 1.49
-        },
-        {
-          "cidade": "Cuiabá",
-          "variacao_pct": 1.28
-        },
-        {
-          "cidade": "São Luís",
           "variacao_pct": 1.17
         },
         {
-          "cidade": "Fortaleza",
-          "variacao_pct": 1.11
-        },
-        {
-          "cidade": "Teresina",
-          "variacao_pct": 1.06
+          "cidade": "Brasília",
+          "variacao_pct": 0.74
         },
         {
           "cidade": "Rio de Janeiro",
-          "variacao_pct": 0.62
+          "variacao_pct": 0.65
         },
         {
-          "cidade": "Florianópolis",
-          "variacao_pct": 0.61
+          "cidade": "Cuiabá",
+          "variacao_pct": 0.64
         },
         {
-          "cidade": "Porto Alegre",
+          "cidade": "São Luís",
+          "variacao_pct": 0.51
+        },
+        {
+          "cidade": "Belo Horizonte",
           "variacao_pct": 0.43
         },
         {
-          "cidade": "São Paulo",
-          "variacao_pct": 0.4
+          "cidade": "Florianópolis",
+          "variacao_pct": 0.42
         },
         {
-          "cidade": "João Pessoa",
-          "variacao_pct": 0.34
-        },
-        {
-          "cidade": "Vitória",
-          "variacao_pct": 0.21
-        },
-        {
-          "cidade": "Belo Horizonte",
-          "variacao_pct": 0.09
-        },
-        {
-          "cidade": "Maceió",
-          "variacao_pct": 0.08
-        },
-        {
-          "cidade": "Salvador",
-          "variacao_pct": 0.06
-        },
-        {
-          "cidade": "Goiânia",
-          "variacao_pct": 0.04
+          "cidade": "Fortaleza",
+          "variacao_pct": 0.38
         },
         {
           "cidade": "Manaus",
-          "variacao_pct": 0.03
+          "variacao_pct": 0.33
         },
         {
-          "cidade": "Natal",
-          "variacao_pct": 0.03
+          "cidade": "São Paulo",
+          "variacao_pct": 0.29
+        },
+        {
+          "cidade": "Vitória",
+          "variacao_pct": 0.25
+        },
+        {
+          "cidade": "Teresina",
+          "variacao_pct": 0.07
+        },
+        {
+          "cidade": "João Pessoa",
+          "variacao_pct": -0.01
+        },
+        {
+          "cidade": "Porto Alegre",
+          "variacao_pct": -0.09
+        },
+        {
+          "cidade": "Goiânia",
+          "variacao_pct": -0.12
         },
         {
           "cidade": "Curitiba",
+          "variacao_pct": -0.38
+        },
+        {
+          "cidade": "Salvador",
           "variacao_pct": -0.43
         },
         {
+          "cidade": "Natal",
+          "variacao_pct": -0.46
+        },
+        {
+          "cidade": "Maceió",
+          "variacao_pct": -0.61
+        },
+        {
           "cidade": "Belém",
-          "variacao_pct": -0.59
+          "variacao_pct": -0.86
         },
         {
           "cidade": "Campo Grande",
-          "variacao_pct": -1.72
+          "variacao_pct": -2.41
         }
       ],
-      "bh_pct": 0.09,
-      "bh_posicao": 14,
+      "bh_pct": 0.43,
+      "bh_posicao": 7,
       "total_capitais": 22,
       "capitais_em_queda": [
+        "João Pessoa",
+        "Porto Alegre",
+        "Goiânia",
         "Curitiba",
+        "Salvador",
+        "Natal",
+        "Maceió",
         "Belém",
         "Campo Grande"
       ],
-      "quantas_em_queda": 3,
+      "quantas_em_queda": 9,
       "capitais_em_alta": [
         "Aracaju",
-        "Brasília",
         "Recife",
+        "Brasília",
+        "Rio de Janeiro",
         "Cuiabá",
         "São Luís",
-        "Fortaleza",
-        "Teresina",
-        "Rio de Janeiro",
-        "Florianópolis",
-        "Porto Alegre",
-        "São Paulo",
-        "João Pessoa",
-        "Vitória",
         "Belo Horizonte",
-        "Maceió",
-        "Salvador",
-        "Goiânia",
+        "Florianópolis",
+        "Fortaleza",
         "Manaus",
-        "Natal"
+        "São Paulo",
+        "Vitória",
+        "Teresina"
       ],
-      "quantas_em_alta": 19
+      "quantas_em_alta": 13
     },
     "ano": {
-      "indice_geral_pct": 4.54,
+      "indice_geral_pct": 4.87,
       "capitais": [
         {
-          "cidade": "Vitória",
-          "variacao_pct": 12.27
-        },
-        {
           "cidade": "Aracaju",
-          "variacao_pct": 11.24
+          "variacao_pct": 13.07
         },
         {
-          "cidade": "Manaus",
-          "variacao_pct": 8.88
+          "cidade": "Vitória",
+          "variacao_pct": 12.55
         },
         {
           "cidade": "Brasília",
-          "variacao_pct": 8.71
-        },
-        {
-          "cidade": "Fortaleza",
-          "variacao_pct": 8.57
+          "variacao_pct": 9.52
         },
         {
           "cidade": "Recife",
-          "variacao_pct": 8.2
-        },
-        {
-          "cidade": "Salvador",
-          "variacao_pct": 7.8
-        },
-        {
-          "cidade": "Teresina",
-          "variacao_pct": 7.42
-        },
-        {
-          "cidade": "Florianópolis",
-          "variacao_pct": 7.3
-        },
-        {
-          "cidade": "São Luís",
-          "variacao_pct": 6.55
-        },
-        {
-          "cidade": "João Pessoa",
-          "variacao_pct": 5.94
-        },
-        {
-          "cidade": "Natal",
-          "variacao_pct": 5.79
-        },
-        {
-          "cidade": "Cuiabá",
-          "variacao_pct": 5.69
-        },
-        {
-          "cidade": "Goiânia",
-          "variacao_pct": 5.39
-        },
-        {
-          "cidade": "Rio de Janeiro",
-          "variacao_pct": 4.99
-        },
-        {
-          "cidade": "Maceió",
-          "variacao_pct": 4.53
-        },
-        {
-          "cidade": "Belém",
-          "variacao_pct": 3.24
-        },
-        {
-          "cidade": "São Paulo",
-          "variacao_pct": 3.0
-        },
-        {
-          "cidade": "Porto Alegre",
-          "variacao_pct": 0.91
-        },
-        {
-          "cidade": "Campo Grande",
-          "variacao_pct": 0.78
-        },
-        {
-          "cidade": "Belo Horizonte",
-          "variacao_pct": 0.28
-        }
-      ],
-      "bh_pct": 0.28,
-      "bh_posicao": 21,
-      "total_capitais": 21,
-      "capitais_em_queda": [],
-      "quantas_em_queda": 0,
-      "capitais_em_alta": [
-        "Vitória",
-        "Aracaju",
-        "Manaus",
-        "Brasília",
-        "Fortaleza",
-        "Recife",
-        "Salvador",
-        "Teresina",
-        "Florianópolis",
-        "São Luís",
-        "João Pessoa",
-        "Natal",
-        "Cuiabá",
-        "Goiânia",
-        "Rio de Janeiro",
-        "Maceió",
-        "Belém",
-        "São Paulo",
-        "Porto Alegre",
-        "Campo Grande",
-        "Belo Horizonte"
-      ],
-      "quantas_em_alta": 21
-    },
-    "doze_meses": {
-      "indice_geral_pct": 5.44,
-      "capitais": [
-        {
-          "cidade": "Vitória",
-          "variacao_pct": 12.32
-        },
-        {
-          "cidade": "Brasília",
-          "variacao_pct": 11.6
-        },
-        {
-          "cidade": "Aracaju",
-          "variacao_pct": 11.57
-        },
-        {
-          "cidade": "Fortaleza",
-          "variacao_pct": 10.45
+          "variacao_pct": 9.46
         },
         {
           "cidade": "Manaus",
-          "variacao_pct": 10.3
+          "variacao_pct": 9.24
         },
         {
-          "cidade": "Salvador",
-          "variacao_pct": 10.16
+          "cidade": "Fortaleza",
+          "variacao_pct": 8.99
         },
         {
           "cidade": "Florianópolis",
-          "variacao_pct": 8.61
-        },
-        {
-          "cidade": "Recife",
-          "variacao_pct": 8.2
-        },
-        {
-          "cidade": "São Luís",
-          "variacao_pct": 8.06
+          "variacao_pct": 7.74
         },
         {
           "cidade": "Teresina",
-          "variacao_pct": 7.7
+          "variacao_pct": 7.5
         },
         {
-          "cidade": "Natal",
-          "variacao_pct": 7.68
+          "cidade": "Salvador",
+          "variacao_pct": 7.34
         },
         {
-          "cidade": "João Pessoa",
-          "variacao_pct": 7.48
-        },
-        {
-          "cidade": "Goiânia",
-          "variacao_pct": 6.34
+          "cidade": "São Luís",
+          "variacao_pct": 7.1
         },
         {
           "cidade": "Cuiabá",
-          "variacao_pct": 6.05
+          "variacao_pct": 6.37
+        },
+        {
+          "cidade": "João Pessoa",
+          "variacao_pct": 5.93
         },
         {
           "cidade": "Rio de Janeiro",
-          "variacao_pct": 5.8
+          "variacao_pct": 5.67
         },
         {
-          "cidade": "Belém",
-          "variacao_pct": 5.01
+          "cidade": "Natal",
+          "variacao_pct": 5.31
+        },
+        {
+          "cidade": "Goiânia",
+          "variacao_pct": 5.26
         },
         {
           "cidade": "Maceió",
-          "variacao_pct": 4.56
+          "variacao_pct": 3.89
         },
         {
           "cidade": "São Paulo",
-          "variacao_pct": 3.59
+          "variacao_pct": 3.3
         },
         {
-          "cidade": "Belo Horizonte",
-          "variacao_pct": 0.89
+          "cidade": "Belém",
+          "variacao_pct": 2.36
         },
         {
           "cidade": "Porto Alegre",
-          "variacao_pct": 0.76
+          "variacao_pct": 0.82
+        },
+        {
+          "cidade": "Belo Horizonte",
+          "variacao_pct": 0.71
         },
         {
           "cidade": "Curitiba",
-          "variacao_pct": 0.22
+          "variacao_pct": -0.45
+        },
+        {
+          "cidade": "Campo Grande",
+          "variacao_pct": -1.65
         }
       ],
-      "bh_pct": 0.89,
-      "bh_posicao": 19,
-      "total_capitais": 21,
-      "capitais_em_queda": [],
-      "quantas_em_queda": 0,
+      "bh_pct": 0.71,
+      "bh_posicao": 20,
+      "total_capitais": 22,
+      "capitais_em_queda": [
+        "Curitiba",
+        "Campo Grande"
+      ],
+      "quantas_em_queda": 2,
       "capitais_em_alta": [
+        "Aracaju",
         "Vitória",
         "Brasília",
-        "Aracaju",
-        "Fortaleza",
-        "Manaus",
-        "Salvador",
-        "Florianópolis",
         "Recife",
-        "São Luís",
+        "Manaus",
+        "Fortaleza",
+        "Florianópolis",
         "Teresina",
-        "Natal",
-        "João Pessoa",
-        "Goiânia",
+        "Salvador",
+        "São Luís",
         "Cuiabá",
+        "João Pessoa",
         "Rio de Janeiro",
-        "Belém",
+        "Natal",
+        "Goiânia",
         "Maceió",
         "São Paulo",
-        "Belo Horizonte",
+        "Belém",
         "Porto Alegre",
-        "Curitiba"
+        "Belo Horizonte"
       ],
-      "quantas_em_alta": 21
+      "quantas_em_alta": 20
+    },
+    "doze_meses": {
+      "indice_geral_pct": 5.17,
+      "capitais": [
+        {
+          "cidade": "Aracaju",
+          "variacao_pct": 13.35
+        },
+        {
+          "cidade": "Vitória",
+          "variacao_pct": 12.6
+        },
+        {
+          "cidade": "Brasília",
+          "variacao_pct": 10.72
+        },
+        {
+          "cidade": "Fortaleza",
+          "variacao_pct": 9.96
+        },
+        {
+          "cidade": "Manaus",
+          "variacao_pct": 9.49
+        },
+        {
+          "cidade": "Recife",
+          "variacao_pct": 9.21
+        },
+        {
+          "cidade": "Florianópolis",
+          "variacao_pct": 8.81
+        },
+        {
+          "cidade": "Salvador",
+          "variacao_pct": 8.68
+        },
+        {
+          "cidade": "Teresina",
+          "variacao_pct": 7.58
+        },
+        {
+          "cidade": "São Luís",
+          "variacao_pct": 7.5
+        },
+        {
+          "cidade": "João Pessoa",
+          "variacao_pct": 6.51
+        },
+        {
+          "cidade": "Cuiabá",
+          "variacao_pct": 6.41
+        },
+        {
+          "cidade": "Natal",
+          "variacao_pct": 5.98
+        },
+        {
+          "cidade": "Rio de Janeiro",
+          "variacao_pct": 5.96
+        },
+        {
+          "cidade": "Goiânia",
+          "variacao_pct": 5.59
+        },
+        {
+          "cidade": "Maceió",
+          "variacao_pct": 4.13
+        },
+        {
+          "cidade": "Belém",
+          "variacao_pct": 3.93
+        },
+        {
+          "cidade": "São Paulo",
+          "variacao_pct": 3.46
+        },
+        {
+          "cidade": "Porto Alegre",
+          "variacao_pct": 0.62
+        },
+        {
+          "cidade": "Belo Horizonte",
+          "variacao_pct": 0.48
+        },
+        {
+          "cidade": "Curitiba",
+          "variacao_pct": -1.06
+        },
+        {
+          "cidade": "Campo Grande",
+          "variacao_pct": -2.86
+        }
+      ],
+      "bh_pct": 0.48,
+      "bh_posicao": 20,
+      "total_capitais": 22,
+      "capitais_em_queda": [
+        "Curitiba",
+        "Campo Grande"
+      ],
+      "quantas_em_queda": 2,
+      "capitais_em_alta": [
+        "Aracaju",
+        "Vitória",
+        "Brasília",
+        "Fortaleza",
+        "Manaus",
+        "Recife",
+        "Florianópolis",
+        "Salvador",
+        "Teresina",
+        "São Luís",
+        "João Pessoa",
+        "Cuiabá",
+        "Natal",
+        "Rio de Janeiro",
+        "Goiânia",
+        "Maceió",
+        "Belém",
+        "São Paulo",
+        "Porto Alegre",
+        "Belo Horizonte"
+      ],
+      "quantas_em_alta": 20
     }
   },
   "inflacao_ipca": {
     "fonte": "IPCA/IBGE, conforme a tabela comparativa do informe do FipeZap",
     "observacao": "Cada campo e uma coluna da linha do IPCA na tabela do informe. Compare cada horizonte com o horizonte correspondente do indice; nunca cruze horizontes.",
-    "mensal_pct": 0.32,
-    "mes_anterior_pct": 0.82,
-    "ano_pct": 4.28,
-    "doze_meses_pct": 4.82,
-    "trecho_literal": "IPCA* IBGE +0,32% +0,82% +4,28% +4,82%"
+    "mensal_pct": 0.22,
+    "mes_anterior_pct": 0.14,
+    "ano_pct": 4.33,
+    "doze_meses_pct": 4.67,
+    "trecho_literal": "IPCA* IBGE +0,22% +0,14% +4,33% +4,67%"
   }
 }
